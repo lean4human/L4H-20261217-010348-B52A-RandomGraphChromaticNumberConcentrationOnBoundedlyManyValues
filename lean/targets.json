@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010348-B52A-RandomGraphChromaticNumberConcentrationOnBoundedlyManyValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "69a22873485b6e1b4ce2ca462f8fa0888d9ecc569072623294acf0f80a907aa6",
+      "source": {
+        "revision": "4d76704d7e395a409023a60ba45952c0279cf91b",
+        "path": "README.md",
+        "sha256": "d663b7edeabe41c06e8e1937f5126f6a49bbb9fccfe4dd1af7a07f72c35cffc6",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1156, first question in the problem statement, on concentration on at most a fixed number of values.",
+        "prior_credit": "Paul Erdős posed the related question about constant-length intervals. Annika Heckel and then Annika Heckel with Oliver Riordan proved polynomial lower bounds on the lengths of high-probability intervals along subsequences. The catalog asks about the number of values."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a constant $C\\in\\mathbb{N}$ and a deterministic sequence of finite sets $A_n\\subseteq\\mathbb{N}$ with $|A_n|\\le C$ for every $n$, such that\n$$\\lim_{n\\to\\infty}\\mathbb{P}\\!\\left(\\chi(G_n)\\in A_n\\right)=1\\,?$$",
+          "title": "Can the chromatic number of a binomial random graph concentrate on a bounded number of values?",
+          "value": "The target fixes the high-probability limit and allows the deterministic set of possible values to vary with the graph order."
+        },
+        "zh": {
+          "statement": "是否存在常数 $C\\in\\mathbb{N}$ 和一列确定的有限集合 $A_n\\subseteq\\mathbb{N}$，使得对每个 $n$ 都有 $|A_n|\\le C$，并且\n$$\\lim_{n\\to\\infty}\\mathbb{P}\\!\\left(\\chi(G_n)\\in A_n\\right)=1\\,?$$",
+          "title": "二项随机图的色数能否集中在固定个数的取值上？",
+          "value": "该命题明确了概率趋于一的要求，允许确定的取值集合随顶点数变化。"
+        }
+      }
+    }
+  }
 }
